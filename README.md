@@ -35,6 +35,7 @@ I love solving complex problems and exploring new technologies — programming i
 ## 🤙 Support me!
 
 [![GitHub Sponsors](https://img.shields.io/badge/Sponsor-❤-green?logo=GitHub&style=for-the-badge)](https://github.com/sponsors/rickypid)
+[![Support on Ko-fi](https://img.shields.io/badge/support-Ko--fi-ff5e5b?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/insideappsrl)
 
 ## 📈 By numbers!
 
